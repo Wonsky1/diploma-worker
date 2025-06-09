@@ -1,0 +1,13 @@
+# Ignore virtual environment directories
+venv/
+.venv/
+
+.github/
+__pycache__/
+.idea/
+.vscode/
+*.log
+*.git
+data.csv
+*.ipynb
+.flake8

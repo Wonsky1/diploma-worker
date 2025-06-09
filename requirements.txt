@@ -1,0 +1,22 @@
+pydantic==2.9.2
+aio-pika==9.4.3
+pydantic-settings==2.3.4
+httpx==0.28.1
+
+#tests related
+pytest
+pytest-mock
+pytest-asyncio
+
+flask
+
+# LLM
+langchain
+langchain-ollama
+langchain-community>=0.0.13
+python-dotenv>=1.0.0
+
+
+# Spacy
+spacy
+spacy-langdetect

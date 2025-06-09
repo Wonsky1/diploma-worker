@@ -1,0 +1,17 @@
+[run]
+omit =
+    */tests/*
+    */test_*.py
+    */__init__.py
+    health.py
+    */workers/di.py
+    */exceptions/*
+    */core/config.py
+    */logger/logger_config.py
+
+branch = True
+
+[report]
+fail_under = 80
+
+show_missing = True
