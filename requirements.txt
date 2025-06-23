@@ -1,6 +1,6 @@
 pydantic==2.9.2
 aio-pika==9.4.3
-pydantic-settings==2.3.4
+pydantic-settings==2.10.0
 httpx==0.28.1
 
 #tests related
